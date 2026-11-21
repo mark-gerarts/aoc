@@ -10,7 +10,7 @@ function is_invalid_part1(id::String)
     iseven(length(id)) || return false
 
     halfway = length(id) ÷ 2
-    id[1:halfway] == id[(halfway+1):end]
+    id[begin:halfway] == id[(halfway+1):end]
 end
 
 function is_invalid_part2(id::String)
