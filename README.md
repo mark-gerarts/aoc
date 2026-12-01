@@ -3,6 +3,12 @@
 I use Advent of Code mostly as a playground to experiment with new programming
 languages.
 
+## [2026](./2026)
+
+| [Julia](./2026/aoc-2026-julia) |
+| --- |
+|  [01.jl](./2026/aoc-2026-julia/01.jl) |
+
 ## [2025](./2025)
 
 | [F#](./2025/aoc-2025-fs) | [Lisp](./2025/aoc-2025-cl) | [Nim](./2025/aoc-2025-nim) | [Prism](./2025/aoc-2025-prism) | [Julia](./2025/aoc-2025-julia) |
@@ -11,14 +17,14 @@ languages.
 |  [Day02.fsx](./2025/aoc-2025-fs/Day02.fsx) |  [02.lisp](./2025/aoc-2025-cl/02.lisp) |  [day02.nim](./2025/aoc-2025-nim/day02.nim) |  [02.pr](./2025/aoc-2025-prism/02.pr) |  [02.jl](./2025/aoc-2025-julia/02.jl) |
 |  [Day03.fsx](./2025/aoc-2025-fs/Day03.fsx) |  [03.lisp](./2025/aoc-2025-cl/03.lisp) |  [day03.nim](./2025/aoc-2025-nim/day03.nim) |  |  [03.jl](./2025/aoc-2025-julia/03.jl) |
 |  [Day04.fsx](./2025/aoc-2025-fs/Day04.fsx) |  [04.lisp](./2025/aoc-2025-cl/04.lisp) |  [day04.nim](./2025/aoc-2025-nim/day04.nim) |  |  [04.jl](./2025/aoc-2025-julia/04.jl) |
-|  [Day05.fsx](./2025/aoc-2025-fs/Day05.fsx) |  [05.lisp](./2025/aoc-2025-cl/05.lisp) |  [day05.nim](./2025/aoc-2025-nim/day05.nim) |  |  |
-|  [Day06.fsx](./2025/aoc-2025-fs/Day06.fsx) |  [06.lisp](./2025/aoc-2025-cl/06.lisp) |  [day06.nim](./2025/aoc-2025-nim/day06.nim) |  |  |
-|  [Day07.fsx](./2025/aoc-2025-fs/Day07.fsx) |  [07.lisp](./2025/aoc-2025-cl/07.lisp) |  [day07.nim](./2025/aoc-2025-nim/day07.nim) |  |  |
-|  [Day08.fsx](./2025/aoc-2025-fs/Day08.fsx) |  [08.lisp](./2025/aoc-2025-cl/08.lisp) |  [day08.nim](./2025/aoc-2025-nim/day08.nim) |  |  |
-|  [Day09.fsx](./2025/aoc-2025-fs/Day09.fsx) |  [09.lisp](./2025/aoc-2025-cl/09.lisp) |  |  |  |
-|  [Day10.fsx](./2025/aoc-2025-fs/Day10.fsx) |  [10.lisp](./2025/aoc-2025-cl/10.lisp) |  |  |  |
-|  [Day11.fsx](./2025/aoc-2025-fs/Day11.fsx) |  [11.lisp](./2025/aoc-2025-cl/11.lisp) |  |  |  |
-|  [Day12.fsx](./2025/aoc-2025-fs/Day12.fsx) |  |  |  |  |
+|  [Day05.fsx](./2025/aoc-2025-fs/Day05.fsx) |  [05.lisp](./2025/aoc-2025-cl/05.lisp) |  [day05.nim](./2025/aoc-2025-nim/day05.nim) |  |  [05.jl](./2025/aoc-2025-julia/05.jl) |
+|  [Day06.fsx](./2025/aoc-2025-fs/Day06.fsx) |  [06.lisp](./2025/aoc-2025-cl/06.lisp) |  [day06.nim](./2025/aoc-2025-nim/day06.nim) |  |  [06.jl](./2025/aoc-2025-julia/06.jl) |
+|  [Day07.fsx](./2025/aoc-2025-fs/Day07.fsx) |  [07.lisp](./2025/aoc-2025-cl/07.lisp) |  [day07.nim](./2025/aoc-2025-nim/day07.nim) |  |  [07.jl](./2025/aoc-2025-julia/07.jl) |
+|  [Day08.fsx](./2025/aoc-2025-fs/Day08.fsx) |  [08.lisp](./2025/aoc-2025-cl/08.lisp) |  [day08.nim](./2025/aoc-2025-nim/day08.nim) |  |  [08.jl](./2025/aoc-2025-julia/08.jl) |
+|  [Day09.fsx](./2025/aoc-2025-fs/Day09.fsx) |  [09.lisp](./2025/aoc-2025-cl/09.lisp) |  |  |  [09.jl](./2025/aoc-2025-julia/09.jl) |
+|  [Day10.fsx](./2025/aoc-2025-fs/Day10.fsx) |  [10.lisp](./2025/aoc-2025-cl/10.lisp) |  |  |  [10.jl](./2025/aoc-2025-julia/10.jl) |
+|  [Day11.fsx](./2025/aoc-2025-fs/Day11.fsx) |  [11.lisp](./2025/aoc-2025-cl/11.lisp) |  |  |  [11.jl](./2025/aoc-2025-julia/11.jl) |
+|  [Day12.fsx](./2025/aoc-2025-fs/Day12.fsx) |  |  |  |  [12.jl](./2025/aoc-2025-julia/12.jl) |
 
 ## [2024](./2024)
 
