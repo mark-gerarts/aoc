@@ -1,0 +1,9 @@
+# Advent of Code 2026 in F#
+
+Usage:
+
+```bash
+dotnet fsi Day01.fsx
+```
+
+Inputs are expected to be in the `input` folder, e.g. `input/01.txt`.
